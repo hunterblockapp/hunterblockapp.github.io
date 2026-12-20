@@ -115,7 +115,7 @@ footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
   <div class="f"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><h3 data-t="منع تسريب DNS|No DNS leaks"></h3><p data-t="الدومينات اللي البرنامج المحظور بيطلبها بتتحول لـ 0.0.0.0 تلقائيًا.|Domains a blocked program asks for are sinkholed to 0.0.0.0 automatically."></p></div>
   <div class="f"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3v12M18 9a3 3 0 100-6 3 3 0 000 6zM6 21a3 3 0 100-6 3 3 0 000 6zM18 9c0 6-12 3-12 9"/></svg><h3 data-t="البرامج الفرعية|Child processes"></h3><p data-t="أي برنامج بيفتحه برنامج محظور بيتحظر هو كمان، وأدوات زي PowerShell و curl بتتقفل.|Anything a blocked app launches is blocked too; helpers like PowerShell and curl are stopped."></p></div>
   <div class="f"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h10"/></svg><h3 data-t="سجل نشاط احترافي|Pro activity log"></h3><p data-t="شوف كل محاولة اتصال اتمنعت: العنوان، البورت، الدومين، والوقت. وصدّرها CSV.|See every blocked attempt: address, port, domain and time. Export to CSV."></p></div>
-  <div class="f"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M8 12h8"/></svg><h3 data-t="تشغيل معزول|Isolated run"></h3><p data-t="شغّل أي برنامج في Sandboxie أو Windows Sandbox من غير نت بضغطة.|Run any program in Sandboxie or Windows Sandbox, offline, in one click."></p></div>
+  <div class="f"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M8 12h8"/></svg><h3 data-t="تشغيل معزول|Isolated run"></h3><p data-t="شغّل أي برنامج في Sandboxie أو Windows Sandbox من غير نت بضغطة. Sandboxie بيتثبت تلقائيًا مع البرنامج.|Run any program in Sandboxie or Windows Sandbox, offline, in one click. Sandboxie is installed for you."></p></div>
   <div class="f"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg><h3 data-t="عزل تلقائي|Auto-isolation"></h3><p data-t="حدد البرنامج مرة واحدة، وبعد كده كل ما تفتحه بالطريقة العادية هيشتغل لوحده جوه Sandboxie من غير نت.|Pick a program once — from then on it starts inside Sandboxie, offline, every time you open it normally."></p></div>
   <div class="f"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12l5 5L20 6"/></svg><h3 data-t="اختبار حقيقي مدمج|Built-in real test"></h3><p data-t="10 خطوات بتثبت إن الحظر شغال فعلًا على جهازك، مش مجرد كلام.|10 real steps prove blocking actually works on your machine."></p></div>
   <div class="f"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg><h3 data-t="للأدمن بس|Admin only"></h3><p data-t="اليوزر العادي مش هيقدر يشيل الحظر أو يمسح البرنامج.|Standard users can't remove blocks or uninstall it."></p></div>
@@ -188,11 +188,11 @@ footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 <div class="final" id="download"><div class="w">
  <img src="logo.webp" width="420" height="420" alt="Hunter Block Free" loading="lazy">
  <h2 data-t="جاهز تقفل الباب؟|Ready to lock the door?"></h2>
- <p class="sub" style="margin:0 auto 26px" data-t="الإصدار 2.3.0 · حوالي 1 ميجا|Version 2.3.0 · about 1 MB"></p>
- <a class="btn" href="HunterBlockFree-Setup-2.3.0.exe" download data-t="تحميل Hunter Block Free|Download Hunter Block Free"></a>
+ <p class="sub" style="margin:0 auto 26px" data-t="الإصدار 2.4.0 · حوالي 4 ميجا|Version 2.4.0 · about 4 MB"></p>
+ <a class="btn" href="HunterBlockFree-Setup-2.4.0.exe" download data-t="تحميل Hunter Block Free|Download Hunter Block Free"></a>
 </div></div>
 
-<footer><div class="w"><span>© 2026 Hunter Block Free</span><span data-t="صُنع بحب في مصر|Made in Egypt"></span></div></footer>
+<footer><div class="w"><span>© 2026 Hunter Block Free · <span data-t="بيتضمن|Includes"></span> <a href="https://github.com/sandboxie-plus/Sandboxie" rel="noopener" style="text-decoration:underline">Sandboxie Classic</a> (GPLv3)</span><span data-t="صُنع بحب في مصر|Made in Egypt"></span></div></footer>
 
 <script>
 let ar=true;const L=()=>{document.documentElement.lang=ar?'ar':'en';document.documentElement.dir=ar?'rtl':'ltr';

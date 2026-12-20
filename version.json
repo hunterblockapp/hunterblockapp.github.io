@@ -1,7 +1,7 @@
 {
-  "version": "2.3.0",
-  "url": "https://hunterblockapp.github.io/HunterBlockFree-Setup-2.3.0.exe",
-  "sha256": "49e248cf7fe7ee367b0c88f342393888d1254272c2d0d3bdb9829537f217350e",
-  "notes_ar": "إشعار بالتحديثات جوه البرنامج، وتحسين البرواز الأحمر للعزل",
-  "notes_en": "In-app update notifications and a better red border for isolated windows"
+  "version": "2.4.0",
+  "url": "https://hunterblockapp.github.io/HunterBlockFree-Setup-2.4.0.exe",
+  "sha256": "4816151f1548826178fdb4463076515725c2aa4c731bc3acc8d632b527ed96ba",
+  "notes_ar": "Sandboxie بيتثبت تلقائيًا مع البرنامج للعزل",
+  "notes_en": "Sandboxie is now installed automatically for isolation"
 }
