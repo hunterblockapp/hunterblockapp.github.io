@@ -164,8 +164,8 @@ footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
  <h2 data-t="أسئلة شائعة|FAQ"></h2><p class="sub"></p>
  <details><summary data-t="هل البرنامج مجاني فعلًا؟|Is it really free?"></summary><p data-t="أيوه. كل المميزات الموجودة دلوقتي هتفضل مجانية، من غير إعلانات ومن غير تتبع.|Yes. Every current feature stays free, with no ads and no tracking."></p></details>
  <details><summary data-t="بيشتغل على أنهي ويندوز؟|Which Windows versions?"></summary><p data-t="Windows 10 و 11، 64-bit. بيحتاج صلاحيات أدمن.|Windows 10 and 11, 64-bit. Requires admin rights."></p></details>
- <details><summary data-t="ويندوز بيظهر تحذير SmartScreen، ليه؟|Why does SmartScreen warn me?"></summary><p data-t="لأن البرنامج جديد ولسه مش موقّع رقميًا. اضغط More info ثم Run anyway.|Because the app is new and not yet code-signed. Click More info, then Run anyway."></p></details>
- <details><summary data-t="هل الحظر 100%؟|Is blocking 100%?"></summary><p data-t="الاتصال المباشر بيتمنع تمامًا. أول طلب DNS لدومين جديد ممكن يعدّي مرة واحدة قبل ما يتحظر — لو عايز صفر تسريب، استخدم وضع التعلم وانت أوفلاين.|Direct connections are fully blocked. The very first DNS lookup of a new domain may pass once before it's sinkholed — for zero leaks, use learning mode while offline."></p></details>
+ <details><summary data-t="ويندوز بيظهر تحذير SmartScreen، ليه؟|Why does SmartScreen warn me?"></summary><p data-t="لأن البرنامج جديد ولسه مش موقّع رقميًا، وبيعمل حاجات حساسة زي تعديل الفايروول، فويندوز بيحذّر من أي برنامج بالشكل ده. اضغط More info ثم Run anyway. وتقدر تتأكد إن الملف هو الأصلي من غير أي تعديل: بصمته (SHA-256) لازم تطابق اللي تحت، وتقدر تفحصه على VirusTotal.|Because the app is new, not yet code-signed, and does sensitive things like editing the firewall, Windows warns about it. Click More info, then Run anyway. You can verify the file is the original, unmodified one: its SHA-256 must match the one below, and you can scan it on VirusTotal."></p><p style="direction:ltr;text-align:left;font-family:monospace;font-size:13px;word-break:break-all;opacity:.85">SHA-256: <span id="sha">…</span><br><a id="vt" href="https://www.virustotal.com/" target="_blank" rel="noopener">VirusTotal ↗</a></p></details>
+ <details><summary data-t="هل الحظر 100%؟|Is blocking 100%?"></summary><p data-t="أيوه للبرامج اللي انت اخترتها: الفايروول بيمنع أي اتصال ليها تمامًا. والبرنامج مش بيحظر أي حاجة تانية من نفسه.|Yes for the programs you choose: the firewall blocks all their connections. Nothing else is blocked on its own."></p></details>
  <details><summary data-t="لو مسحت البرنامج الحظر بيتشال؟|Does uninstalling remove the blocks?"></summary><p data-t="ملف الإزالة بيسألك: تشيل كل قواعد الحظر ولا تسيبها.|The uninstaller asks whether to remove all block rules or keep them."></p></details>
 </div></section>
 
@@ -188,8 +188,8 @@ footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 <div class="final" id="download"><div class="w">
  <img src="logo.webp" width="420" height="420" alt="Hunter Block Free" loading="lazy">
  <h2 data-t="جاهز تقفل الباب؟|Ready to lock the door?"></h2>
- <p class="sub" style="margin:0 auto 26px" data-t="الإصدار 2.5.0 · حوالي 4 ميجا|Version 2.5.0 · about 4 MB"></p>
- <a class="btn" href="HunterBlockFree-Setup-2.5.0.exe" download data-t="تحميل Hunter Block Free|Download Hunter Block Free"></a>
+ <p class="sub" style="margin:0 auto 26px" data-t="الإصدار 2.5.1 · حوالي 4 ميجا|Version 2.5.1 · about 4 MB"></p>
+ <a class="btn" href="HunterBlockFree-Setup-2.5.1.exe" download data-t="تحميل Hunter Block Free|Download Hunter Block Free"></a>
 </div></div>
 
 <footer><div class="w"><span>© 2026 Hunter Block Free · <span data-t="بيتضمن|Includes"></span> <a href="https://github.com/sandboxie-plus/Sandboxie" rel="noopener" style="text-decoration:underline">Sandboxie Classic</a> (GPLv3)</span><span data-t="صُنع بحب في مصر|Made in Egypt"></span></div></footer>
@@ -206,5 +206,6 @@ if(j.success){cf.reset();cm.style.color='var(--grn)';cm.textContent=ar?'✓ وص
 catch(_){cm.style.color='var(--red)';cm.textContent=ar?'حصلت مشكلة في الإرسال، جرّب تاني بعد شوية.':'Could not send. Please try again later.'}b.disabled=false};
 document.getElementById('lang').onclick=()=>{ar=!ar;L()};L();
 </script>
+<script>fetch('version.json',{cache:'no-store'}).then(r=>r.json()).then(v=>{document.getElementById('sha').textContent=v.sha256;document.getElementById('vt').href='https://www.virustotal.com/gui/file/'+v.sha256;}).catch(()=>{});</script>
 </body>
 </html>

@@ -1,7 +1,7 @@
 {
-  "version": "2.5.0",
-  "url": "https://hunterblockapp.github.io/HunterBlockFree-Setup-2.5.0.exe",
-  "sha256": "b90da05f41f493ba87847e12d0454a6ca8ded966e58650a6491332bf4d0685d6",
-  "notes_ar": "البرنامج بقى يقطع النت عن البرامج اللي انت اخترتها بس، ومش بيحظر أي حاجة لوحده",
-  "notes_en": "Only the programs you select are blocked; nothing is blocked automatically anymore"
+  "version": "2.5.1",
+  "url": "https://hunterblockapp.github.io/HunterBlockFree-Setup-2.5.1.exe",
+  "sha256": "419a0cf645b980a5cfa629c480fd937fe0394e83ea10055e8e49125726897282",
+  "notes_ar": "توضيح الاختيارات الإضافية في صفحة الحماية، وسجل بالبرامج اللي اتفك عنها الحظر التلقائي",
+  "notes_en": "Clearer protection options and a log of programs unblocked from automatic blocking"
 }
