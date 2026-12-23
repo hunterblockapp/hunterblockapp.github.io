@@ -1,7 +1,7 @@
 {
-  "version": "2.4.2",
-  "url": "https://hunterblockapp.github.io/HunterBlockFree-Setup-2.4.2.exe",
-  "sha256": "c39e774592735f100118a49775774333ec1a75a89df4e25cfd17a6ac6027a16c",
-  "notes_ar": "البرامج المعزولة تقدر تطبع وتحفظ PDF (Microsoft Print to PDF / Adobe PDF) والنت يفضل مقفول",
-  "notes_en": "Isolated programs can print and save to PDF while the internet stays blocked"
+  "version": "2.4.3",
+  "url": "https://hunterblockapp.github.io/HunterBlockFree-Setup-2.4.3.exe",
+  "sha256": "ec427aeb4e1096688044660680ae6877e270a1670ead85a837e0ee80e37c5d8c",
+  "notes_ar": "إصلاح: الطباعة وحفظ PDF من البرامج المعزولة كانت بتطلع صفحة بيضا",
+  "notes_en": "Fix: printing / saving PDF from isolated programs produced blank pages"
 }
