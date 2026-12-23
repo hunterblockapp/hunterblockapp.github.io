@@ -1,7 +1,7 @@
 {
-  "version": "2.4.3",
-  "url": "https://hunterblockapp.github.io/HunterBlockFree-Setup-2.4.3.exe",
-  "sha256": "ec427aeb4e1096688044660680ae6877e270a1670ead85a837e0ee80e37c5d8c",
-  "notes_ar": "إصلاح: الطباعة وحفظ PDF من البرامج المعزولة كانت بتطلع صفحة بيضا",
-  "notes_en": "Fix: printing / saving PDF from isolated programs produced blank pages"
+  "version": "2.5.0",
+  "url": "https://hunterblockapp.github.io/HunterBlockFree-Setup-2.5.0.exe",
+  "sha256": "b90da05f41f493ba87847e12d0454a6ca8ded966e58650a6491332bf4d0685d6",
+  "notes_ar": "البرنامج بقى يقطع النت عن البرامج اللي انت اخترتها بس، ومش بيحظر أي حاجة لوحده",
+  "notes_en": "Only the programs you select are blocked; nothing is blocked automatically anymore"
 }
