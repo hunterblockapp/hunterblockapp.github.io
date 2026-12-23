@@ -1,7 +1,7 @@
 {
-  "version": "2.4.0",
-  "url": "https://hunterblockapp.github.io/HunterBlockFree-Setup-2.4.0.exe",
-  "sha256": "4816151f1548826178fdb4463076515725c2aa4c731bc3acc8d632b527ed96ba",
-  "notes_ar": "Sandboxie بيتثبت تلقائيًا مع البرنامج للعزل",
-  "notes_en": "Sandboxie is now installed automatically for isolation"
+  "version": "2.4.1",
+  "url": "https://hunterblockapp.github.io/HunterBlockFree-Setup-2.4.1.exe",
+  "sha256": "db835c2c66dec9b72abff1899f622b709c8e339e9b09d0a5d4b3240ac3c10e65",
+  "notes_ar": "البرامج المعزولة تقدر تطبع على الطابعة والنت يفضل مقفول",
+  "notes_en": "Isolated programs can now print while the internet stays blocked"
 }
