@@ -1,7 +1,7 @@
 {
-  "version": "2.5.1",
-  "url": "https://hunterblockapp.github.io/HunterBlockFree-Setup-2.5.1.exe",
-  "sha256": "419a0cf645b980a5cfa629c480fd937fe0394e83ea10055e8e49125726897282",
-  "notes_ar": "توضيح الاختيارات الإضافية في صفحة الحماية، وسجل بالبرامج اللي اتفك عنها الحظر التلقائي",
-  "notes_en": "Clearer protection options and a log of programs unblocked from automatic blocking"
+  "version": "2.5.2",
+  "url": "https://hunterblockapp.github.io/HunterBlockFree-Setup-2.5.2.exe",
+  "sha256": "cd0e4f0ae14c1bf1f98c343831446df9e7fe76e20ff2ade172ef26238f69ea78",
+  "notes_ar": "صفحة جديدة \"عن البرنامج\" فيها رقم الإصدار والتحديثات، وإصلاح إن اللغة الإنجليزي مكانتش بتتحفظ",
+  "notes_en": "New About page with version and updates; fixed English language not being remembered"
 }
