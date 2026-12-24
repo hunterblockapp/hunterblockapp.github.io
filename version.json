@@ -1,7 +1,7 @@
 {
-  "version": "2.5.2",
-  "url": "https://hunterblockapp.github.io/HunterBlockFree-Setup-2.5.2.exe",
-  "sha256": "cd0e4f0ae14c1bf1f98c343831446df9e7fe76e20ff2ade172ef26238f69ea78",
-  "notes_ar": "صفحة جديدة \"عن البرنامج\" فيها رقم الإصدار والتحديثات، وإصلاح إن اللغة الإنجليزي مكانتش بتتحفظ",
-  "notes_en": "New About page with version and updates; fixed English language not being remembered"
+  "version": "2.5.3",
+  "url": "https://hunterblockapp.github.io/HunterBlockFree-Setup-2.5.3.exe",
+  "sha256": "56b66190b22913963a34fca588895b06bc93d44ccfdd13302cab66044a30b648",
+  "notes_ar": "زرار جديد \"حظر كل برامج الشركة\" (مثلاً كل ملفات Autodesk)، واللغة اللي بتختارها في التثبيت بتتطبق على طول",
+  "notes_en": "New \"Block a whole company\" button (e.g. every Autodesk file), and the installer's language now applies right away"
 }
