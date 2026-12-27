@@ -1,7 +1,7 @@
 {
-  "version": "2.5.4",
-  "url": "https://hunterblockapp.github.io/HunterBlockFree-Setup-2.5.4.exe",
-  "sha256": "31ed0453b7eb5e74576f3a38038d14efe6990d790278c862e08100c346eda843",
-  "notes_ar": "إصلاح أدوات Acrobat الجديدة (زي Compare Files) جوه الساند بوكس",
-  "notes_en": "Fix for Acrobat's newer tools (like Compare Files) inside the sandbox"
+  "version": "2.5.5",
+  "url": "https://hunterblockapp.github.io/HunterBlockFree-Setup-2.5.5.exe",
+  "sha256": "b5ffac102a3719fb3d98928c5ef7e13b308b165e04d4a18499b70166b6e26393",
+  "notes_ar": "إصلاح مهم: العزل بقى للبرنامج اللي انت تختاره بس، مع شاشة تعلّم فيها على اللي يتعزل",
+  "notes_en": "Important fix: isolation applies only to the program you choose, with a screen to tick exactly what gets isolated"
 }
