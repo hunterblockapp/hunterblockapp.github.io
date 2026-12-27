@@ -1,7 +1,7 @@
 {
-  "version": "2.5.5",
-  "url": "https://hunterblockapp.github.io/HunterBlockFree-Setup-2.5.5.exe",
-  "sha256": "b5ffac102a3719fb3d98928c5ef7e13b308b165e04d4a18499b70166b6e26393",
-  "notes_ar": "إصلاح مهم: العزل بقى للبرنامج اللي انت تختاره بس، مع شاشة تعلّم فيها على اللي يتعزل",
-  "notes_en": "Important fix: isolation applies only to the program you choose, with a screen to tick exactly what gets isolated"
+  "version": "2.5.6",
+  "url": "https://hunterblockapp.github.io/HunterBlockFree-Setup-2.5.6.exe",
+  "sha256": "20194edd8218f7f8ae08f3028c7e02c49be6989bece9585b5730e9a55c47459d",
+  "notes_ar": "إصلاح: إلغاء العزل بقى بيشيل البرنامج من الصندوق فعلًا، وزرار جديد \"إلغاء كل العزل\"",
+  "notes_en": "Fix: removing isolation now really takes the program out of the box; new \"Remove all isolation\" button"
 }
